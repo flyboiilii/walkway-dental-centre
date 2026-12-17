@@ -1,31 +1,37 @@
-# Walkway Wellness Dentistry — unofficial website preview
+# Walkway Wellness Dentistry - unofficial website preview
 
-Demo site built for the clinic's review. Not the clinic's official site. Every route carries a noindex tag and a bilingual preview label.
+A bilingual preview site for Walkway Wellness Dentistry, Sharjah, Al Mamsha by Alef, Muwaileh Commercial, United Arab Emirates. English at `/`, Arabic at `/ar`. Made for the clinic's review only. Not the clinic's official site, and not indexed.
 
-## Facts used, and where each came from
+Every page carries `noindex, nofollow, nocache` and a visible bilingual line saying it is an unofficial preview made for the clinic's review and not the clinic's official site. The footer credits the page to Hady Ashraf.
 
-| Fact on the page | Source |
-|---|---|
-| Name "Walkway Wellness Dentistry" | The clinic's wall sign (Google listing photo) and its LinkedIn company page. Google and Instagram use "Walkway Dental Centre"; that form is deliberately not used here, per the build brief. |
-| Address: Al Mamsha by Alef, building SW3, Muwaileh Commercial, Sharjah | Google Business listing, 13 Dec 2026 |
-| Map link and coordinates 25.308849, 55.4676185 | Google Maps place ID ChIJDSCmbNJfXz4R32harTM3KL4 |
-| WhatsApp 058 517 0524 | The only number linked in the clinic's own Instagram bio (wa.me/971585170524) |
-| Landline 06 715 0524 | Google Business listing |
-| Hours: Sat–Thu 10:00 AM–9:00 PM, Friday closed | Google listing hours panel, 13 Dec 2026; Practo lists the same Monday–Thursday hours |
-| Rating 5.0 from 451 reviews | Google reviews panel, 13 Dec 2026 |
-| The three review quotes | Verbatim from the clinic's public Google reviews (Jamal Alowais, Ha AlS, Bashaair Ahmad). Two other reviews name the clinic's doctors and were not used. |
-| "Wellness dentistry" description, and the immersive-journey wording | The clinic's own LinkedIn company "About" text |
-| Experiential dentistry: aroma therapy, music therapy, technology for anxious patients | The founder Mohamed Minshad's public LinkedIn profile |
-| Rifna Mohamed Minshad, Medical Director; Mohamed Minshad, Founder | Walkway Wellness Dentistry LinkedIn company page and the founder's profile |
-| All photographs | The clinic's public Google listing, 13 Dec 2026 |
+## Facts and sources (checked 17 December 2026)
 
-## Deliberately not on the page
+| Fact on the site | Value used | Source |
+| --- | --- | --- |
+| Clinic name | Walkway Wellness Dentistry | The clinic's public Google listing |
+| Area | Sharjah, Al Mamsha by Alef, Muwaileh Commercial, United Arab Emirates | Google listing |
+| Address | Al Mamsha by Alef, SW3, Muwaileh Commercial, Sharjah. | Google listing address field |
+| Phone | +971 6 715 0524 | Google listing |
+| WhatsApp | +971 58 517 0524 (wa.me/971585170524) | Opening wa.me on this number shows no WhatsApp Business name, only the bare number (checked 17 December 2026). The number is the mobile the clinic links from its own Instagram, so the button ships, but the number is unconfirmed. |
+| Google rating | 5.0 from 451 reviews | Google listing, read 17 December 2026 |
+| Opening hours | Saturday to Thursday 10:00 to 21:00, closed Friday | Google listing hours panel, read 17 December 2026 |
+| Treatments | The treatment strip on the page is the clinic's own wellness-dentistry wording, carried over from the earlier build. | As recorded |
+| Photographs | Listing photographs only | The photographs on the page are the clinic's own photographs from its public Google listing, captioned on the page as exactly that. |
+| Review quote | One review, Arabic as written plus our English translation | Hayder Alawsy, 5 stars, 7 months before 17 December 2026. Arabic as written on the listing, with our English translation labelled as ours. |
 
-- **No treatments section.** The clinic publishes no service list anywhere it controls. The two education sections (gum health, clear aligners) are general dental education, not a claim about the clinic's services.
-- **No prices.** None are published.
-- **No Arabic trading name.** The clinic publishes none, so the Arabic page keeps the Latin name rather than inventing a transliteration.
-- **No "Walkway Dental Centre" wording.** The sign and LinkedIn form is used, as instructed.
-- **No second branch.** A Dubai Investment Park location appears in a two-year-old Instagram post and is not mentioned.
-- **No before/after imagery.** The clinic publishes no case photos, so no illustrative case gallery is shown.
+## Deliberately left out
 
-Built by Hady Ashraf — https://flyboiilii-ai.github.io
+- No price, no warranty, no certification, no doctor invented. Nothing on the page claims a result.
+- No stock photography, no illustration captioned as the clinic.
+- No before/after pairs presented as this clinic's cases. The pairs on the page are generated illustrations and are captioned as illustrations.
+
+## What changed in this upgrade
+
+- The Google listing is named "Walkway Dental Centre"; the page uses "Walkway Wellness Dentistry", the name on the clinic's own signage in its listing photographs. Worth confirming with the clinic which name it wants.
+- Typography brought to the current template and the font files re-pointed inside this repository instead of the earlier build's folder.
+- One review added in the patient's own Arabic with our English translation marked as ours.
+- Arabic route: Arabic disclaimer first, hours ranges no longer broken by bidi, one numeral system for the rating row, letter-spacing removed from Arabic text, and the hours summary under the rating enlarged on phones.
+
+## Build
+
+Single-page static export of the `drahmedelhoshy` dental template (Next.js, `output: "export"`), served from this repository on GitHub Pages with `basePath` set to `/walkway-dental-centre`. Typography follows the current template: Hanken Grotesk for Latin body, IBM Plex Sans Arabic for Arabic body, Amiri for Arabic display, Instrument Serif for Latin display. Fonts are self-hosted in `fonts/`.
